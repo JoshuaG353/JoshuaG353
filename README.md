@@ -65,8 +65,8 @@ Academic project for managing school users and academic events, with an Angular 
 August 2026 – Present
 
 - Development of a Power Apps application for guided vehicle inspection, designed to streamline issue logging and help improve final audit times.
-- Structuring and documentation of digital inspection checklists, including an approach where auditors only flag failed items to reduce data entry.
-- Transformation and organization of vehicle function verification data using Power Query, preparing it for analysis and visualization in Power BI.
+- Structuring and documentation of digital inspection checklists, with a quick-access and quick-logging approach to reduce data entry.
+- Transformation and organization of vehicle function verification data using Excel and Power Query, preparing it for analysis and visualization in Power BI.
 
 ### Web Development, Social Service – BUAP Cybersecurity Program
 January 2025 – July 2025
